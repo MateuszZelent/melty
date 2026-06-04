@@ -135,7 +135,7 @@
     "@anthropic-ai/sdk": "^0.24.3",
     "@octokit/rest": "^21.0.1",
     "@vscode/webview-ui-toolkit": "^1.4.0",
-    "axios": "^1.7.3",
+    "axios": "^1.16.0",
     "diff": "^6.0.0-beta",
     "dotenv": "^16.4.5",
     "node-tree-sitter": "^0.0.1",
